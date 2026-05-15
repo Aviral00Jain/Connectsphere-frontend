@@ -1,0 +1,21 @@
+.feed-page {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.feed-posts {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-suggested-users {
+  display: none;
+  margin-bottom: var(--space-4);
+}
+
+@media (max-width: 1024px) {
+  .mobile-suggested-users {
+    display: block;
+  }
+}

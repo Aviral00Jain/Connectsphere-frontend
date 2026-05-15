@@ -1,0 +1,62 @@
+.trending-widget {
+  padding: var(--space-4);
+  border-radius: var(--radius-xl);
+}
+
+.trending-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.trending-icon {
+  color: var(--primary-400);
+}
+
+.trending-header h3 {
+  font-size: var(--text-lg);
+}
+
+.trending-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.trending-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-2);
+  border-radius: var(--radius-md);
+  transition: background var(--transition-fast);
+}
+
+.trending-item:hover {
+  background: var(--bg-glass-hover);
+}
+
+.trending-rank {
+  color: var(--text-tertiary);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.trending-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.trending-tag {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: var(--text-sm);
+}
+
+.trending-count {
+  color: var(--text-secondary);
+  font-size: var(--text-xs);
+}

@@ -1,0 +1,136 @@
+.sidebar-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding-bottom: var(--space-4);
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  flex: 1;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-full);
+  color: var(--text-primary);
+  font-size: var(--text-lg);
+  font-weight: 500;
+  transition: all var(--transition-fast);
+  text-decoration: none;
+}
+
+.sidebar-item:hover {
+  background: var(--bg-glass);
+}
+
+.sidebar-item.active {
+  font-weight: 700;
+}
+
+.sidebar-icon-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-fast);
+}
+
+.sidebar-item:hover .sidebar-icon-wrapper {
+  transform: scale(1.1);
+}
+
+.sidebar-item.active .sidebar-icon-wrapper {
+  color: var(--primary-500);
+}
+
+.sidebar-badge {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  background: var(--danger-500);
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+  border: 2px solid var(--bg-primary);
+}
+
+.sidebar-divider {
+  height: 1px;
+  background: var(--border-subtle);
+  margin: var(--space-2) var(--space-4);
+}
+
+.admin-item {
+  color: var(--warning-500);
+}
+
+.admin-item.active .sidebar-icon-wrapper {
+  color: var(--warning-500);
+}
+
+.sidebar-footer {
+  margin-top: auto;
+}
+
+.sidebar-user-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-full);
+  transition: all var(--transition-fast);
+}
+
+.sidebar-user-card:hover {
+  background: var(--bg-glass);
+}
+
+.user-card-info {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.user-card-name {
+  font-weight: 600;
+  font-size: var(--text-sm);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.user-card-handle {
+  color: var(--text-tertiary);
+  font-size: var(--text-xs);
+}
+
+@media (max-width: 1024px) {
+  .sidebar-label, .user-card-info {
+    display: none;
+  }
+  
+  .sidebar-item {
+    padding: var(--space-3);
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+  }
+  
+  .sidebar-user-card {
+    padding: var(--space-2);
+    justify-content: center;
+  }
+}

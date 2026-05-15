@@ -1,0 +1,71 @@
+.suggested-widget {
+  padding: var(--space-4);
+  border-radius: var(--radius-xl);
+}
+
+.suggested-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+.suggested-header h3 {
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+.suggested-view-all {
+  font-size: var(--text-sm);
+  color: var(--primary-400);
+  font-weight: 500;
+}
+
+.suggested-view-all:hover {
+  text-decoration: underline;
+}
+
+.suggested-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.suggested-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.suggested-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  text-decoration: none;
+  min-width: 0; /* for text truncation */
+  flex: 1;
+}
+
+.suggested-details {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.suggested-name {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.suggested-handle {
+  color: var(--text-tertiary);
+  font-size: var(--text-xs);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
